@@ -1,0 +1,36 @@
+version: "3.9"
+
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+      - "8001:8001"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-PLACEHOLDER}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-PLACEHOLDER}
+      - DEFAULT_MODEL=${DEFAULT_MODEL:-mock}
+      - JUDGE_MODEL=${JUDGE_MODEL:-mock}
+      - MAX_CONCURRENT=${MAX_CONCURRENT:-5}
+      - DB_PATH=/app/data/eval_results.db
+    volumes:
+      - eval_data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+    restart: unless-stopped
+
+  prometheus:
+    image: prom/prometheus:latest
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+    depends_on:
+      - api
+
+volumes:
+  eval_data:

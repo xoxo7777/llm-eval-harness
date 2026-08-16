@@ -1,0 +1,212 @@
+[
+  {
+    "id": "code_001",
+    "description": "Return the sum of all even numbers in a list.",
+    "signature": "def sum_evens(numbers: list[int]) -> int:",
+    "test_cases": [
+      {"call": "sum_evens([1, 2, 3, 4, 5, 6])", "expected": 12},
+      {"call": "sum_evens([])", "expected": 0},
+      {"call": "sum_evens([1, 3, 5])", "expected": 0},
+      {"call": "sum_evens([2, 4, 6])", "expected": 12}
+    ]
+  },
+  {
+    "id": "code_002",
+    "description": "Return True if a string is a palindrome (reads the same forwards and backwards), ignoring case.",
+    "signature": "def is_palindrome(s: str) -> bool:",
+    "test_cases": [
+      {"call": "is_palindrome('racecar')", "expected": true},
+      {"call": "is_palindrome('hello')", "expected": false},
+      {"call": "is_palindrome('Madam')", "expected": true},
+      {"call": "is_palindrome('')", "expected": true}
+    ]
+  },
+  {
+    "id": "code_003",
+    "description": "Return the nth Fibonacci number (0-indexed, so fib(0)=0, fib(1)=1, fib(2)=1).",
+    "signature": "def fibonacci(n: int) -> int:",
+    "test_cases": [
+      {"call": "fibonacci(0)", "expected": 0},
+      {"call": "fibonacci(1)", "expected": 1},
+      {"call": "fibonacci(6)", "expected": 8},
+      {"call": "fibonacci(10)", "expected": 55}
+    ]
+  },
+  {
+    "id": "code_004",
+    "description": "Return a list of all prime numbers up to and including n.",
+    "signature": "def primes_up_to(n: int) -> list[int]:",
+    "test_cases": [
+      {"call": "primes_up_to(10)", "expected": [2, 3, 5, 7]},
+      {"call": "primes_up_to(1)", "expected": []},
+      {"call": "primes_up_to(2)", "expected": [2]},
+      {"call": "primes_up_to(20)", "expected": [2, 3, 5, 7, 11, 13, 17, 19]}
+    ]
+  },
+  {
+    "id": "code_005",
+    "description": "Given a list of integers, return a new list with duplicates removed while preserving order.",
+    "signature": "def remove_duplicates(lst: list) -> list:",
+    "test_cases": [
+      {"call": "remove_duplicates([1, 2, 2, 3, 3, 4])", "expected": [1, 2, 3, 4]},
+      {"call": "remove_duplicates([])", "expected": []},
+      {"call": "remove_duplicates([1, 1, 1])", "expected": [1]},
+      {"call": "remove_duplicates([3, 1, 2, 1, 3])", "expected": [3, 1, 2]}
+    ]
+  },
+  {
+    "id": "code_006",
+    "description": "Return the factorial of a non-negative integer n.",
+    "signature": "def factorial(n: int) -> int:",
+    "test_cases": [
+      {"call": "factorial(0)", "expected": 1},
+      {"call": "factorial(1)", "expected": 1},
+      {"call": "factorial(5)", "expected": 120},
+      {"call": "factorial(7)", "expected": 5040}
+    ]
+  },
+  {
+    "id": "code_007",
+    "description": "Count the frequency of each character in a string and return a dictionary.",
+    "signature": "def char_frequency(s: str) -> dict:",
+    "test_cases": [
+      {"call": "char_frequency('aab')", "expected": {"a": 2, "b": 1}},
+      {"call": "char_frequency('')", "expected": {}},
+      {"call": "char_frequency('abc')", "expected": {"a": 1, "b": 1, "c": 1}}
+    ]
+  },
+  {
+    "id": "code_008",
+    "description": "Return True if a number is a perfect square.",
+    "signature": "def is_perfect_square(n: int) -> bool:",
+    "test_cases": [
+      {"call": "is_perfect_square(4)", "expected": true},
+      {"call": "is_perfect_square(9)", "expected": true},
+      {"call": "is_perfect_square(10)", "expected": false},
+      {"call": "is_perfect_square(0)", "expected": true}
+    ]
+  },
+  {
+    "id": "code_009",
+    "description": "Flatten a nested list (one level deep) into a single list.",
+    "signature": "def flatten(lst: list) -> list:",
+    "test_cases": [
+      {"call": "flatten([[1, 2], [3, 4], [5]])", "expected": [1, 2, 3, 4, 5]},
+      {"call": "flatten([])", "expected": []},
+      {"call": "flatten([[1], [2], [3]])", "expected": [1, 2, 3]}
+    ]
+  },
+  {
+    "id": "code_010",
+    "description": "Reverse the words in a sentence (preserve word order reversal but keep each word intact).",
+    "signature": "def reverse_words(sentence: str) -> str:",
+    "test_cases": [
+      {"call": "reverse_words('hello world')", "expected": "world hello"},
+      {"call": "reverse_words('one two three')", "expected": "three two one"},
+      {"call": "reverse_words('python')", "expected": "python"}
+    ]
+  },
+  {
+    "id": "code_011",
+    "description": "Return the most frequently occurring element in a list. If there is a tie, return any one of them.",
+    "signature": "def most_frequent(lst: list):",
+    "test_cases": [
+      {"call": "most_frequent([1, 1, 2, 3])", "expected": 1},
+      {"call": "most_frequent(['a', 'b', 'a', 'c', 'a'])", "expected": "a"},
+      {"call": "most_frequent([5])", "expected": 5}
+    ]
+  },
+  {
+    "id": "code_012",
+    "description": "Binary search: return the index of target in a sorted list, or -1 if not found.",
+    "signature": "def binary_search(lst: list, target) -> int:",
+    "test_cases": [
+      {"call": "binary_search([1, 3, 5, 7, 9], 5)", "expected": 2},
+      {"call": "binary_search([1, 3, 5, 7, 9], 6)", "expected": -1},
+      {"call": "binary_search([], 1)", "expected": -1},
+      {"call": "binary_search([1], 1)", "expected": 0}
+    ]
+  },
+  {
+    "id": "code_013",
+    "description": "Return the number of vowels (a, e, i, o, u) in a string, case-insensitive.",
+    "signature": "def count_vowels(s: str) -> int:",
+    "test_cases": [
+      {"call": "count_vowels('hello')", "expected": 2},
+      {"call": "count_vowels('AEIOU')", "expected": 5},
+      {"call": "count_vowels('bcdfg')", "expected": 0},
+      {"call": "count_vowels('')", "expected": 0}
+    ]
+  },
+  {
+    "id": "code_014",
+    "description": "Rotate a list to the right by k positions.",
+    "signature": "def rotate_right(lst: list, k: int) -> list:",
+    "test_cases": [
+      {"call": "rotate_right([1, 2, 3, 4, 5], 2)", "expected": [4, 5, 1, 2, 3]},
+      {"call": "rotate_right([1, 2, 3], 0)", "expected": [1, 2, 3]},
+      {"call": "rotate_right([], 3)", "expected": []}
+    ]
+  },
+  {
+    "id": "code_015",
+    "description": "Return the two numbers from a list that add up to a target sum, as a sorted tuple. Assume exactly one solution exists.",
+    "signature": "def two_sum(numbers: list[int], target: int) -> tuple:",
+    "test_cases": [
+      {"call": "two_sum([2, 7, 11, 15], 9)", "expected": [2, 7]},
+      {"call": "two_sum([3, 2, 4], 6)", "expected": [2, 4]},
+      {"call": "two_sum([1, 5, 3, 7], 8)", "expected": [1, 7]}
+    ]
+  },
+  {
+    "id": "code_016",
+    "description": "Return True if two strings are anagrams of each other (same characters, same counts, ignoring spaces and case).",
+    "signature": "def are_anagrams(s1: str, s2: str) -> bool:",
+    "test_cases": [
+      {"call": "are_anagrams('listen', 'silent')", "expected": true},
+      {"call": "are_anagrams('hello', 'world')", "expected": false},
+      {"call": "are_anagrams('Astronomer', 'Moon starer')", "expected": true}
+    ]
+  },
+  {
+    "id": "code_017",
+    "description": "Given a list of integers, return the maximum subarray sum (Kadane's algorithm).",
+    "signature": "def max_subarray_sum(nums: list[int]) -> int:",
+    "test_cases": [
+      {"call": "max_subarray_sum([-2, 1, -3, 4, -1, 2, 1, -5, 4])", "expected": 6},
+      {"call": "max_subarray_sum([1])", "expected": 1},
+      {"call": "max_subarray_sum([-1, -2, -3])", "expected": -1}
+    ]
+  },
+  {
+    "id": "code_018",
+    "description": "Return a list of the unique permutations of a list of distinct integers.",
+    "signature": "def get_permutations(lst: list) -> list:",
+    "test_cases": [
+      {"call": "len(get_permutations([1, 2, 3]))", "expected": 6},
+      {"call": "len(get_permutations([1]))", "expected": 1},
+      {"call": "len(get_permutations([]))", "expected": 1}
+    ]
+  },
+  {
+    "id": "code_019",
+    "description": "Merge two sorted lists into one sorted list without using the built-in sort.",
+    "signature": "def merge_sorted(a: list, b: list) -> list:",
+    "test_cases": [
+      {"call": "merge_sorted([1, 3, 5], [2, 4, 6])", "expected": [1, 2, 3, 4, 5, 6]},
+      {"call": "merge_sorted([], [1, 2])", "expected": [1, 2]},
+      {"call": "merge_sorted([1], [])", "expected": [1]}
+    ]
+  },
+  {
+    "id": "code_020",
+    "description": "Given a string, return a new string with all consecutive duplicate characters reduced to a single character.",
+    "signature": "def compress_string(s: str) -> str:",
+    "test_cases": [
+      {"call": "compress_string('aaabbbcc')", "expected": "abc"},
+      {"call": "compress_string('abcd')", "expected": "abcd"},
+      {"call": "compress_string('aabbcc')", "expected": "abc"},
+      {"call": "compress_string('')", "expected": ""}
+    ]
+  }
+]
